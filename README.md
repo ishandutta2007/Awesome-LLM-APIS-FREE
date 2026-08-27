@@ -4,11 +4,14 @@
 
 <p align="center">
   <!-- GitHub Shields Badges -->
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://freellm.net"><img src="https://img.shields.io/badge/🌐_Portal-freellm.net-3b82f6?style=for-the-badge" alt="Portal" /></a>
   <a href="https://github.com/open-free-llm-api/awesome-free-llm-apis/stargazers"><img src="https://img.shields.io/badge/⭐_Stars-Awesome_Community-yellow?style=for-the-badge" alt="Stars" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/⚖️_License-MIT-emerald?style=for-the-badge" alt="License" /></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/🤝_PRs-Welcome-purple?style=for-the-badge" alt="PRs Welcome" /></a>
   <a href="https://freellm.net/free-llm-api-keys/"><img src="https://img.shields.io/badge/🔑_FREE_APIs-450%2B_Models-pink?style=for-the-badge" alt="FREE APIs" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 <!-- AUTO_STATS -->
@@ -311,6 +314,12 @@ Please review our [Contributing Guidelines](CONTRIBUTING.md) for full instructio
 - ⚙️ **Interactive Config Generator:** <a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>
 - 🎮 **Online FREE AI Playground:** <a href="https://freellm.net/playground/" target="_blank" rel="noopener">freellm.net/playground/</a>
 - 📊 **Side-by-Side Model Comparison:** <a href="https://freellm.net/compare/" target="_blank" rel="noopener">freellm.net/compare/</a>
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-LLM-APIS-FREE&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-LLM-APIS-FREE&type=date&legend=top-left)
 
 ---
 
