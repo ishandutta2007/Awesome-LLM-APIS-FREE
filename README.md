@@ -183,7 +183,7 @@ Providers that periodically renew free credits or provide generous developer sta
 | **OpenRouter** | 35+ | `https://openrouter.ai/api/v1` | **Free Tier** (35+ models at $0.00 cost, 50-1000 RPD) / Paid top-up ($5+) | [Get Key →](https://openrouter.ai/workspaces/default/keys) | [OpenRouter Guide](free-ai-providers/openrouter.md) |
 | **xAI** | 3 | `https://api.x.ai/v1` | **Free Credits** ($25/month free credits upon sign up) / Pay-as-you-go | [Get Key →](https://console.x.ai) | [xAI Console](https://console.x.ai) |
 | **AI21 Labs** | 2 | `https://api.ai21.com/studio/v1` | **Free Trial Tier** (200 RPM, 10 RPS, $10 initial developer credit) | [Get Key →](https://studio.ai21.com/account/api-key) | [AI21 Studio](https://studio.ai21.com) |
-<!-- END_RENEWABLE -->
+| **OpenCSG** | Various | `https://opencsg.com/aigateway/v1` | **One-time signup/trial credits** (CNY 30 TOKEN voucher + 1 month CSGLite, regular CNY 39, after register + real-name verification; extra CNY 20 TOKEN voucher for hackathon signup 2026/12/3-2027/1/8; invite CNY 20/person; vouchers valid 3 months; no card required) | [Get Key →](https://opencsg.com) | [OpenCSG Docs](https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart) <!-- END_RENEWABLE --> |
 
 ---
 
